@@ -8,7 +8,7 @@ Detects whether a rider is wearing a helmet (**Helmet**) or not (**No Helmet**) 
 Not wearing a helmet is a major cause of fatal two-wheeler accidents. This project trains an object detection model that finds heads in an image and labels each one as `Helmet` or `No Helmet`. It could be used for road-safety monitoring.
 
 ## Links
-- Roboflow project: [PASTE ROBOFLOW PROJECT LINK]
+- Roboflow project: https://app.roboflow.com/navamis-workspace-9wlb7/helmet-detection-yolo-1awqn/models/navamis-workspace-9wlb7/bikers-with-and-without-helmet-thekk-1-yolo26s-t1
 - Trained model and test page: [PASTE MODEL URL]
 - Original dataset: [PASTE UNIVERSE DATASET LINK]
 
