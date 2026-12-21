@@ -83,6 +83,7 @@ You need the trained weights saved as `best.pt` in the same folder. Download the
 - Add object tracking so each rider is counted once
 - Add license plate detection for violations
 
+
 ## Tech Stack
 YOLO26 (Ultralytics), Roboflow, Gradio, Python
 
