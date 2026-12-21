@@ -19,4 +19,5 @@ demo = gr.Interface(
     description="Upload an image or use your webcam to detect Helmet / No Helmet.",
 )
 
+
 demo.launch(share=True)
