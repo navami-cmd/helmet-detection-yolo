@@ -64,7 +64,7 @@ The frontend is a Gradio app (`app.py`). Open the live demo link above, then:
 
 ## How to Run Locally
 ```bash
-git clone https://github.com/[YOUR-USERNAME]/helmet-detection-yolo.git
+git clone https://github.com/navami-cmd/helmet-detection-yolo.git
 cd helmet-detection-yolo
 pip install -r requirements.txt
 python app.py
