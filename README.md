@@ -1,6 +1,6 @@
-# Helmet Detection using YOLO26
+#  Helmet Detection using YOLO26
 
-Detects whether a rider is wearing a helmet (**Helmet**) or not (**No Helmet**) in images and webcam video. Built with **YOLO26 (Small)** and **Roboflow**.
+Detects whether a rider is wearing a helmet (**Helmet**) or not (**No Helmet**) in images and webcam video. Built with **YOLO26 (Small)** and **Roboflow**, with a **Gradio** frontend.
 
 ![Detection example](photos/detection1.png)
 
@@ -8,14 +8,14 @@ Detects whether a rider is wearing a helmet (**Helmet**) or not (**No Helmet**) 
 Not wearing a helmet is a major cause of fatal two-wheeler accidents. This project trains an object detection model that finds heads in an image and labels each one as `Helmet` or `No Helmet`. It could be used for road-safety monitoring.
 
 ## Links
-- Roboflow project: https://app.roboflow.com/navamis-workspace-9wlb7/helmet-detection-yolo-1awqn/models/navamis-workspace-9wlb7/bikers-with-and-without-helmet-thekk-1-yolo26s-t1
-- Trained model and test page: [PASTE MODEL URL]
-- Original dataset: [PASTE UNIVERSE DATASET LINK]
+- Roboflow project (public): https://universe.roboflow.com/navamis-workspace-9wlb7/helmet-detection-yolo-1awqn
+- Live demo (Gradio): https://bd13b19776e94fba97.gradio.live
+  *(This link only works while the demo is running and expires after about 72 hours. See "How to Run" to start your own.)*
 
 ## Dataset
 | Item | Details |
 |---|---|
-| Source | "Bikers with and without helmet" from Roboflow Universe (forked, credit to the original author) |
+| Source | "Bikers with and without helmet" dataset from Roboflow Universe (forked; credit to the original author) |
 | Total images | 839 |
 | Split | 611 train / 151 validation / 77 test |
 | Classes | `Helmet`, `No Helmet` |
@@ -56,10 +56,11 @@ What this shows:
 - `No Helmet` is the harder class: 3 bare heads were missed and 2 were mistaken for helmets.
 - The most common error is **false alarms**: 8 background objects were predicted as helmets.
 
-## Demo
-**Option 1: Roboflow test page.** Open the model link above, then upload an image or use the webcam.
-
-**Option 2: Gradio app** (`app.py`) with image upload, webcam and a confidence slider.
+## Demo (Frontend)
+The frontend is a Gradio app (`app.py`). Open the live demo link above, then:
+1. Upload an image or use your webcam
+2. Adjust the **confidence threshold** slider
+3. Click **Submit** to see the detected `Helmet` / `No Helmet` boxes with confidence scores
 
 ## How to Run Locally
 ```bash
@@ -68,10 +69,10 @@ cd helmet-detection-yolo
 pip install -r requirements.txt
 python app.py
 ```
-The trained weights (`best.pt`) can be downloaded from the Roboflow model page ("Download Weights").
+You need the trained weights saved as `best.pt` in the same folder. Download them from the Roboflow model page ("Download Weights"). The app can also be run in Google Colab with `demo.launch(share=True)` to get a public link.
 
 ## Observations and Limitations
-- **Confidence threshold matters.** At the default 50% the model returned no detections on a close-up photo that looked different from the training data. Lowering it to about 20-25% made it detect the helmets. This is the precision vs recall trade-off: a lower threshold finds more objects but adds more false alarms.
+- **Confidence threshold matters.** At a 50% threshold the model returned no detections on a close-up photo that looked different from the training data. Lowering it to about 20-35% made it detect the helmets. This is the precision vs recall trade-off: a lower threshold finds more objects but adds more false alarms.
 - **Limited diversity.** The dataset is small and mostly street scenes of motorbike riders, so the model may not generalize to other angles, lighting or settings.
 - **Box tightness.** mAP@50:95 is around 50%, so boxes are correct but not always perfectly tight.
 
