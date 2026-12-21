@@ -9,13 +9,14 @@ Not wearing a helmet is a major cause of fatal two-wheeler accidents. This proje
 
 ## Links
 - Roboflow project (public): https://universe.roboflow.com/navamis-workspace-9wlb7/helmet-detection-yolo-1awqn
+- Original dataset (forked from): [PASTE UNIVERSE DATASET LINK]
 - Live demo (Gradio): https://bd13b19776e94fba97.gradio.live
-  *(This link only works while the demo is running and expires after about 72 hours. See "How to Run" to start your own.)*
+  *(This link only works while the demo is running and expires after about 72 hours. See "How to Run Locally" to start your own.)*
 
 ## Dataset
 | Item | Details |
 |---|---|
-| Source | "Bikers with and without helmet" dataset from Roboflow Universe (forked; credit to the original author) |
+| Source | "Bikers with and without helmet" from Roboflow Universe ([link](PASTE UNIVERSE DATASET LINK)), forked and used for training. Credit to the original author. |
 | Total images | 839 |
 | Split | 611 train / 151 validation / 77 test |
 | Classes | `Helmet`, `No Helmet` |
@@ -64,7 +65,7 @@ The frontend is a Gradio app (`app.py`). Open the live demo link above, then:
 
 ## How to Run Locally
 ```bash
-git clone https://github.com/navami-cmd/helmet-detection-yolo.git
+git clone https://github.com/[YOUR-USERNAME]/helmet-detection-yolo.git
 cd helmet-detection-yolo
 pip install -r requirements.txt
 python app.py
