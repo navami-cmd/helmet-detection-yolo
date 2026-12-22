@@ -1,4 +1,4 @@
-# 🪖 Helmet Detection using YOLO26
+# Helmet Detection using YOLO26
 
 Detects whether a rider is wearing a helmet (**Helmet**) or not (**No Helmet**) in images. Built with **YOLO26 (Small)** and **Roboflow**, with a **Gradio** frontend.
 
