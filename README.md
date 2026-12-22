@@ -1,4 +1,4 @@
-# Helmet Detection using YOLO26
+#  Helmet Detection using YOLO26
 
 Detects whether a rider is wearing a helmet (**Helmet**) or not (**No Helmet**) in images. Built with **YOLO26 (Small)** and **Roboflow**, with a **Gradio** frontend.
 
@@ -10,7 +10,7 @@ Not wearing a helmet is a major cause of fatal two-wheeler accidents. This proje
 ## Links
 - Roboflow project (public): https://universe.roboflow.com/navamis-workspace-9wlb7/helmet-detection-yolo-1awqn
 - Original dataset (forked from): https://universe.roboflow.com/sayed-ahmed-ashik/bikers-with-and-without-helmet
-- Live demo (Gradio): [PASTE NEW GRADIO LINK] *(This link only works while the demo is running and expires after about 72 hours. See "How to Run Locally" to start your own.)*
+- Live demo (Gradio): https://1ff5c5b689456e103c.gradio.live *(This link only works while the demo is running and expires after about 72 hours. See "How to Run Locally" to start your own.)*
 
 ## Dataset
 | Item | Details |
