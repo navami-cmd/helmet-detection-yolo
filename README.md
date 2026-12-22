@@ -1,6 +1,6 @@
-#  Helmet Detection using YOLO26
+# 🪖 Helmet Detection using YOLO26
 
-Detects whether a rider is wearing a helmet (**Helmet**) or not (**No Helmet**) in images and webcam video. Built with **YOLO26 (Small)** and **Roboflow**, with a **Gradio** frontend.
+Detects whether a rider is wearing a helmet (**Helmet**) or not (**No Helmet**) in images. Built with **YOLO26 (Small)** and **Roboflow**, with a **Gradio** frontend.
 
 ![Detection example](photos/detection1.png)
 
@@ -10,17 +10,16 @@ Not wearing a helmet is a major cause of fatal two-wheeler accidents. This proje
 ## Links
 - Roboflow project (public): https://universe.roboflow.com/navamis-workspace-9wlb7/helmet-detection-yolo-1awqn
 - Original dataset (forked from): https://universe.roboflow.com/sayed-ahmed-ashik/bikers-with-and-without-helmet
-- Live demo (Gradio): https://bd13b19776e94fba97.gradio.live
-  *(This link only works while the demo is running and expires after about 72 hours. See "How to Run Locally" to start your own.)*
+- Live demo (Gradio): [PASTE NEW GRADIO LINK] *(This link only works while the demo is running and expires after about 72 hours. See "How to Run Locally" to start your own.)*
 
 ## Dataset
 | Item | Details |
 |---|---|
-| Source | "Bikers with and without helmet" by Sayed Ahmed Ashik on Roboflow Universe ([link](https://universe.roboflow.com/sayed-ahmed-ashik/bikers-with-and-without-helmet)), forked and used for training. License: Public Domain. |
+| Source | "Bikers with and without helmet" by Sayed Ahmed Ashik on Roboflow Universe, forked and used for training. License: Public Domain. |
 | Total images | 839 |
 | Split | 611 train / 151 validation / 77 test |
 | Classes | `Helmet`, `No Helmet` |
-| Preprocessing / augmentation | None for v1 |
+| Augmentation | None |
 
 ## Model and Training
 - Architecture: YOLO26 Object Detection (Small)
@@ -59,7 +58,7 @@ What this shows:
 
 ## Demo (Frontend)
 The frontend is a Gradio app (`app.py`). Open the live demo link above, then:
-1. Upload an image or use your webcam
+1. Upload an image
 2. Adjust the **confidence threshold** slider
 3. Click **Submit** to see the detected `Helmet` / `No Helmet` boxes with confidence scores
 
@@ -77,15 +76,8 @@ You need the trained weights saved as `best.pt` in the same folder. Download the
 - **Limited diversity.** The dataset is small and mostly street scenes of motorbike riders, so the model may not generalize to other angles, lighting or settings.
 - **Box tightness.** mAP@50:95 is around 50%, so boxes are correct but not always perfectly tight.
 
-## Future Work
-- Add more diverse images (close-ups, night, rain, different angles)
-- Train a version with augmentation and compare it with v1
-- Add object tracking so each rider is counted once
-- Add license plate detection for violations
-
-
 ## Tech Stack
 YOLO26 (Ultralytics), Roboflow, Gradio, Python
 
 ## License
-The YOLO26 model weights are under AGPL-3.0. The dataset belongs to its original author on Roboflow Universe.
+The YOLO26 model weights are under AGPL-3.0. The dataset is by Sayed Ahmed Ashik (Public Domain) on Roboflow Universe.
