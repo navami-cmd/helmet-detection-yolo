@@ -11,13 +11,12 @@ def detect(image, conf):
 demo = gr.Interface(
     fn=detect,
     inputs=[
-        gr.Image(sources=["upload", "webcam"], type="numpy", label="Image"),
+        gr.Image(sources=["upload"], type="numpy", label="Image"),
         gr.Slider(0.05, 0.9, value=0.25, label="Confidence threshold"),
     ],
     outputs=gr.Image(label="Detections"),
     title="Helmet Detection (YOLO26)",
-    description="Upload an image or use your webcam to detect Helmet / No Helmet.",
+    description="Upload an image to detect Helmet / No Helmet.",
 )
-
 
 demo.launch(share=True)
