@@ -4,6 +4,7 @@ Detects whether a rider is wearing a helmet (**Helmet**) or not (**No Helmet**) 
 
 ![Detection example](photos/detection1.png)
 
+
 ## Overview
 Not wearing a helmet is a major cause of fatal two-wheeler accidents. This project trains an object detection model that finds heads in an image and labels each one as `Helmet` or `No Helmet`. It could be used for road-safety monitoring.
 
