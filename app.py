@@ -7,7 +7,6 @@ def detect(image, conf):
     bgr = image[:, :, ::-1]
     result = model.predict(bgr, conf=conf)[0]
     return result.plot()[:, :, ::-1]
-
 demo = gr.Interface(
     fn=detect,
     inputs=[
